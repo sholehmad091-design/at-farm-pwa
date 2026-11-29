@@ -1,0 +1,21 @@
+AT PKP / AT KP — PEMBARUAN LOCK MOBILE & SUMBER DANA PENGELUARAN
+
+Basis: arsip gabungan yang diunggah pengguna, folder 01_KEUANGAN_PENJUALAN/at-farm-pwa.
+
+Perubahan:
+1. Tampilan Apps Script memakai viewport terkunci (minimum/maximum scale 1, user-scalable=no).
+2. Menambahkan pencegahan pinch zoom dan double-tap zoom, tetap mengizinkan scroll vertikal.
+3. Form Pengeluaran Uang memiliki dropdown wajib 'Ambil Dana Dari': MODAL atau LABA.
+4. Form tidak dapat disimpan sebelum sumber dana dipilih.
+5. Sumber dana dikirim sebagai sumberUang ke fungsi saveExpense yang sudah tersedia di Code.gs.
+6. Rekap pengeluaran menghitung totalExpenseModal dan totalExpenseProfit sehingga pengeluaran LABA mengurangi sisa laba; pengeluaran MODAL tercatat terpisah sebagai penarikan modal.
+7. Data lama yang kolom sumbernya kosong tetap dibaca sebagai MODAL. Tidak ada penghapusan data.
+
+Pemasangan:
+- PWA AT KP: update file at-farm-pwa ke repository GitHub Pages yang benar, lalu commit/push.
+- Apps Script: perbarui APPS_SCRIPT/Index.html dan APPS_SCRIPT/Code.gs pada project yang terhubung ke Spreadsheet AT KP, lalu Deploy > Manage deployments > Edit > New version > Deploy.
+- Periksa SPREADSHEET_ID dan URL /exec yang aktif sebelum deploy. Jangan membuat project baru.
+- Refresh PWA / tutup-buka aplikasi setelah deployment.
+
+Catatan:
+Perubahan ini belum diuji terhadap Spreadsheet produksi atau perangkat Android nyata.

@@ -1,29 +1,26 @@
 {
-  "id": "/at-farm-pwa/",
-  "name": "AT FARM",
-  "short_name": "AT FARM",
-  "description": "Aplikasi penjualan, kasir, laporan dan keuangan AT FARM",
-  "start_url": "./?v=10.49&source=pwa",
+  "id": "./?app=pasar-at-farm-2-keuangan",
+  "name": "AT PKP",
+  "short_name": "AT PKP",
+  "description": "Aplikasi khusus keuangan dan penjualan PASAR AT FARM 2",
+  "start_url": "./?app=pasar-at-farm-2-keuangan",
   "scope": "./",
   "display": "standalone",
-  "display_override": [
-    "standalone"
-  ],
-  "background_color": "#000000",
-  "theme_color": "#000000",
-  "orientation": "portrait-primary",
+  "background_color": "#f4f7fc",
+  "theme_color": "#f4f7fc",
   "icons": [
     {
-      "src": "./icon-192.png?v=10.49",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icon-512.png?v=10.49",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
-  ]
+  ],
+  "orientation": "portrait-primary"
 }
